@@ -2,7 +2,7 @@
     "servers": [
         {
             "name": "Dexter's Server",
-            "address": "https://dexter-kh-server.onrender.com",
+            "address": "https://dexter-server-7aku.onrender.com",
             "kind": 2
         },
         {
